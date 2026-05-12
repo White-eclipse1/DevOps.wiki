@@ -42,17 +42,17 @@ Pruebas | Vitest (backend + frontend)
 
 <h2>Cómo está organizado este wiki</h2>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Arquitectura">Arquitectura</a></strong> — componentes, diagrama y cómo se relacionan</li>
-<li><strong><a href="https://claude.ai/chat/Estructura-del-Repositorio">Estructura del Repositorio</a></strong> — qué hace cada carpeta y archivo</li>
-<li><strong><a href="https://claude.ai/chat/Setup-Local">Setup Local</a></strong> — cómo levantar el proyecto en tu máquina</li>
-<li><strong><a href="https://claude.ai/chat/API-Reference">API Reference</a></strong> — endpoints del Worker y de Pages Functions</li>
-<li><strong><a href="https://claude.ai/chat/Base-de-Datos">Base de Datos</a></strong> — schema de D1, migraciones y seed</li>
-<li><strong><a href="https://claude.ai/chat/Monitoreo-con-Axiom">Monitoreo con Axiom</a></strong> — eventos, variables y debugging</li>
-<li><strong><a href="https://claude.ai/chat/CI-CD-Pipeline">CI/CD Pipeline</a></strong> — los 7 workflows de GitHub Actions</li>
-<li><strong><a href="https://claude.ai/chat/Infraestructura">Infraestructura</a></strong> — Terraform y Cloudflare</li>
-<li><strong><a href="https://claude.ai/chat/Docker">Docker</a></strong> — imagen <code>galeria-viva-tooling</code></li>
-<li><strong><a href="https://claude.ai/chat/Pruebas-y-Validacion">Pruebas y Validación</a></strong> — tests unitarios, smoke y validate-manifest</li>
-<li><strong><a href="https://claude.ai/chat/Branching-y-Workflow">Branching y Workflow</a></strong> — estrategia de ramas y commits</li>
+<li><strong><a >Arquitectura</a></strong> — componentes, diagrama y cómo se relacionan</li>
+<li><strong><a>Estructura del Repositorio</a></strong> — qué hace cada carpeta y archivo</li>
+<li><strong><a>Setup Local</a></strong> — cómo levantar el proyecto en tu máquina</li>
+<li><strong><a>API Reference</a></strong> — endpoints del Worker y de Pages Functions</li>
+<li><strong><a>Base de Datos</a></strong> — schema de D1, migraciones y seed</li>
+<li><strong><a">Monitoreo con Axiom</a></strong> — eventos, variables y debugging</li>
+<li><strong><a>CI/CD Pipeline</a></strong> — los 7 workflows de GitHub Actions</li>
+<li><strong><a>Infraestructura</a></strong> — Terraform y Cloudflare</li>
+<li><strong><a>Docker</a></strong> — imagen <code>galeria-viva-tooling</code></li>
+<li><strong><a>Pruebas y Validación</a></strong> — tests unitarios, smoke y validate-manifest</li>
+<li><strong><a>Branching y Workflow</a></strong> — estrategia de ramas y commits</li>
 </ul>
 <h2>Estado del proyecto</h2>
 <p>El proyecto entrega lo definido en la propuesta original:</p>
