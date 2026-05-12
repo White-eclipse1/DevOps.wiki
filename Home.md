@@ -74,7 +74,7 @@ Una plataforma React + Cloudflare Pages que exhibe el catálogo de obras de Lul�
 
 ## Sitio en producción
 
-- **URL**: <https://paaginaludos.pages.dev/>
+- **URL**: <https://paaginaludos-devops.pages.dev/>
 - **Rutas principales**:
   - `/customer` — vista cliente con home, obra destacada, sobre el artista, proceso, testimonios y contacto
   - `/gallery` — galería pública filtrable por tipo, colección, disponibilidad y búsqueda
