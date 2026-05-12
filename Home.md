@@ -4,7 +4,7 @@
 <p>Una plataforma React + Cloudflare Pages que exhibe el catálogo de obras de Lulú Cárdenas, con backend serverless en Cloudflare Workers + D1, infraestructura como código en Terraform, monitoreo con Axiom y siete pipelines de GitHub Actions.</p>
 <h2>Sitio en producción</h2>
 <ul>
-<li><strong>URL</strong>: <a href="https://paaginaludos.pages.dev/">https://paaginaludos.pages.dev/</a></li>
+<li><strong>URL</strong>: <a href="https://paaginaludos-devops.pages.dev/">https://paaginaludos.pages.dev/</a></li>
 <li><strong>Rutas principales</strong>:
 <ul>
 <li><code>/customer</code> — vista cliente con home, obra destacada, sobre el artista, proceso, testimonios y contacto</li>
